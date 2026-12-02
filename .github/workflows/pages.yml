@@ -19,7 +19,7 @@ concurrency:
 
 env:
   CORE_REPO: HenochWarempel/socialpostgenerator
-  CORE_REF: kaart               # tijdelijk: branch met de nieuwste kern; zet op main zodra die is gemerged (of op een tag voor een vaste versie)
+  CORE_REF: main               # zet op een tag (bijv. v1) om deze klant op een vaste versie van de kern te houden
 
 jobs:
   deploy:
