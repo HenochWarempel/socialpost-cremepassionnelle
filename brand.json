@@ -125,7 +125,8 @@
           "ctaSub": "",
           "terms": "Zolang de voorraad strekt. Niet te combineren met andere acties."
         }
-      }
+      },
+      "layout": "kaart"
     },
     "product": {
       "presets": {
@@ -138,7 +139,8 @@
           "ctaSub": "",
           "terms": ""
         }
-      }
+      },
+      "layout": "kaart"
     },
     "evenement": {
       "presets": {
@@ -151,7 +153,8 @@
           "ctaSub": "",
           "terms": ""
         }
-      }
+      },
+      "layout": "kaart"
     },
     "quote": {
       "presets": {
