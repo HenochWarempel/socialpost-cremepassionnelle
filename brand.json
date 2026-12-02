@@ -5,7 +5,7 @@
   "colors": {
     "primary": "#965C29",
     "tint": "#C78589",
-    "text": "#3B2314"
+    "text": "#1F1B18"
   },
   "fonts": {
     "body": {
@@ -91,6 +91,28 @@
     "story"
   ],
   "types": {
+    "mededeling": {
+      "presets": {
+        "nl": {
+          "labels": {}
+        }
+      }
+    },
+    "openingstijden": {
+      "presets": {
+        "nl": {
+          "labels": {},
+          "heading": "Openingstijden deze week"
+        }
+      }
+    },
+    "fotopost": {
+      "presets": {
+        "nl": {
+          "labels": {}
+        }
+      }
+    },
     "aanbieding": {
       "presets": {
         "nl": {
@@ -141,5 +163,27 @@
         }
       }
     }
-  }
+  },
+  "palette": [
+    {
+      "name": "Groen",
+      "color": "#8CB474"
+    },
+    {
+      "name": "Koraal",
+      "color": "#DA6464"
+    },
+    {
+      "name": "Taupe",
+      "color": "#947C6C"
+    },
+    {
+      "name": "Bruin",
+      "color": "#965C29"
+    },
+    {
+      "name": "Roze",
+      "color": "#C78589"
+    }
+  ]
 }
