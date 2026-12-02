@@ -36,6 +36,19 @@
       "scale": 1,
       "lineHeight": 1.15,
       "padBottom": 0.04
+    },
+    "accent": {
+      "family": "Playlist Script",
+      "dir": "fonts",
+      "file": "playlist-script.woff2",
+      "weights": [
+        400
+      ],
+      "weightRange": "100 900",
+      "subsets": [
+        "latin"
+      ],
+      "scale": 1.3
     }
   },
   "logo": "assets/logo.png",
