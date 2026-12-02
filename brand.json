@@ -1,0 +1,132 @@
+{
+  "id": "cremepassionnelle",
+  "name": "Crème Passionnelle",
+  "exampleUrl": "https://cremepassionnelle.nl/",
+  "colors": {
+    "primary": "#965C29",
+    "tint": "#C78589",
+    "text": "#3B2314"
+  },
+  "fonts": {
+    "body": {
+      "family": "Open Sans",
+      "dir": "fonts",
+      "file": "open-sans-{subset}-{weight}-normal.woff2",
+      "weights": [
+        400,
+        600,
+        700
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext"
+      ]
+    },
+    "heading": {
+      "family": "Patua One",
+      "dir": "fonts",
+      "file": "patua-one-{subset}-{weight}-normal.woff2",
+      "weights": [
+        400
+      ],
+      "weightRange": "100 900",
+      "subsets": [
+        "latin"
+      ],
+      "scale": 1,
+      "lineHeight": 1.15,
+      "padBottom": 0.04
+    }
+  },
+  "logo": "assets/logo.png",
+  "logoBox": {
+    "left": 150,
+    "top": 6,
+    "width": 150,
+    "height": 164,
+    "align": "center top"
+  },
+  "shapes": {
+    "blob": {
+      "src": "assets/blob.svg",
+      "width": 572,
+      "height": 167
+    },
+    "wave": {
+      "src": "assets/wave.svg",
+      "width": 1174,
+      "height": 96
+    },
+    "union": {
+      "src": "assets/union.svg",
+      "width": 1254,
+      "height": 1298,
+      "recolor": {
+        "#B0DAE7": "tint"
+      }
+    }
+  },
+  "contact": {
+    "phone": "06-21500869",
+    "email": "leon@cremepassionnelle.nl",
+    "web": "",
+    "address": "Didamsestraat 15, Zevenaar"
+  },
+  "formats": [
+    "square",
+    "portrait",
+    "story"
+  ],
+  "types": {
+    "aanbieding": {
+      "presets": {
+        "nl": {
+          "labels": {
+            "kicker": "Aanbieding",
+            "was": "Van",
+            "qr": "Bekijk online"
+          },
+          "cta": "Kom langs!",
+          "ctaSub": "",
+          "terms": "Zolang de voorraad strekt. Niet te combineren met andere acties."
+        }
+      }
+    },
+    "product": {
+      "presets": {
+        "nl": {
+          "labels": {
+            "kicker": "Nieuw",
+            "qr": "Bestel online"
+          },
+          "cta": "Proef het zelf!",
+          "ctaSub": "",
+          "terms": ""
+        }
+      }
+    },
+    "evenement": {
+      "presets": {
+        "nl": {
+          "labels": {
+            "kicker": "Evenement",
+            "qr": "Aanmelden"
+          },
+          "cta": "Wees erbij!",
+          "ctaSub": "",
+          "terms": ""
+        }
+      }
+    },
+    "quote": {
+      "presets": {
+        "nl": {
+          "labels": {
+            "kicker": "Klantervaring"
+          },
+          "foot": "cremepassionnelle.nl"
+        }
+      }
+    }
+  }
+}
